@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>bookkeeper</Name>
+  <Repository>ghcr.io/fugginold/bookkeeper:latest</Repository>
+  <Registry>https://github.com/FugginOld/bookkeeper/pkgs/container/bookkeeper</Registry>
+  <Branch>
+    <Tag>latest</Tag>
+    <TagDescription>Latest release</TagDescription>
+  </Branch>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/FugginOld/bookkeeper/issues</Support>
+  <Project>https://github.com/FugginOld/bookkeeper</Project>
+  <Overview>
+    Book Keeper is a self-hosted tracker for the books you own and read. Scan a barcode or
+    search Open Library, keep bookmarks, mark books finished, follow series and export to CSV.
+    Each person signs in to their own separate library.
+
+    The first visitor creates the first account, so open the web page and do that right after
+    installing, before you expose it to the internet. Camera scanning needs HTTPS (a reverse
+    proxy); USB scanners and typed ISBNs work over plain HTTP.
+
+    Book Keeper is not affiliated with, endorsed by, or sponsored by Lime Technology or Unraid.
+  </Overview>
+  <Category>MediaApp:Books Productivity:</Category>
+  <WebUI>http://[IP]:[PORT:8080]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/FugginOld/unraid-templates/main/templates/bookkeeper.xml</TemplateURL>
+  <ReadMe>https://raw.githubusercontent.com/FugginOld/bookkeeper/main/README.md</ReadMe>
+  <!-- Pinned to a commit so the URL never changes under CA's icon cache. -->
+  <Icon>https://raw.githubusercontent.com/FugginOld/bookkeeper/afecf40ec7ad76ad6cf348f170b7bc66c108b88d/app/static/icon-512.png</Icon>
+  <ExtraSearchTerms>book books library reading isbn barcode scanner bookmark series openlibrary</ExtraSearchTerms>
+  <Requires/>
+  <License>MIT</License>
+  <MinVer>6.9</MinVer>
+  <ExtraParams>--user 99:100</ExtraParams>
+  <PostArgs/>
+  <Config Name="WebUI Port" Target="8080" Default="8090" Mode="tcp"
+          Description="Port for the web page."
+          Type="Port" Display="always" Required="true" Mask="false">8090</Config>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/bookkeeper" Mode="rw"
+          Description="Libraries and accounts. Back up this whole folder."
+          Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/bookkeeper</Config>
+  <Config Name="OL_CONTACT" Target="OL_CONTACT" Default="" Mode=""
+          Description="Optional. Your email, sent to Open Library with requests, as they ask of API users."
+          Type="Variable" Display="always" Required="false" Mask="false"/>
+</Container>

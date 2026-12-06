@@ -12,6 +12,7 @@ Unraid Community Applications template repository for [@FugginOld](https://githu
 
 ## Contents
 
+- `templates/bookkeeper.xml` — [bookkeeper](https://github.com/FugginOld/bookkeeper)
 - `templates/topographer.xml` — [topographer](https://github.com/FugginOld/topographer)
 - `plugins/hbaviewer.xml` — [Unraid-HBAviewer](https://github.com/FugginOld/Unraid-HBAviewer)
 - `plugins/unraid-balance.xml` — [Unraid-Rebalance](https://github.com/FugginOld/Unraid-Rebalance)
