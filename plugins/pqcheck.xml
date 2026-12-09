@@ -9,6 +9,7 @@ NetBird status output), see what to fix, keep a history, scan on a schedule with
 notifications, and follow the score from a Dashboard tile (Unraid 7.2+).
 
 Needs no credentials and changes nothing on the machines it checks.
+Originally created by Evan Gargiulo (Servers@Home).
   </Overview>
 
   <PluginURL>https://raw.githubusercontent.com/FugginOld/Unraid-pqcheck/main/pqcheck.plg</PluginURL>
