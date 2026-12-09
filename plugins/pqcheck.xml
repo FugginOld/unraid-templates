@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Plugin>
-  <Name>pqcheck</Name>
+  <Name>Unraid-pqcheck</Name>
 
   <Overview>
 Check whether the SSH servers and TLS services on your network use post-quantum
